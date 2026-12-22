@@ -1,13 +1,13 @@
 {% set name = "pephubclient" %}
-{% set version = "0.6.0" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pephubclient-{{ version }}.tar.gz
-  sha256: 562ce60ef8163ec6182be84cbd207ae8c1c82d823321443845fffa770f39e10d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pephubclient-{{ version }}.tar.gz
+  sha256: fc0280e65020347fc99c03f6f2f3b8b3c839f56e2d50c92a8a871a906f1bf106
 
 build:
   entry_points:
